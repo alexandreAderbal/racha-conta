@@ -13,6 +13,7 @@ module.exports = ({ config }) => {
     ...config,
     plugins: [
       ...plugins,
+      "expo-status-bar",
       [
         "react-native-google-mobile-ads",
         {
